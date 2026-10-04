@@ -1,11 +1,11 @@
 [package]
 name = "i2p_client"
 version = "0.4.0"
-authors = ["Brian Taylor <brian@resolvingarchitecture.io>"]
+authors = ["Brian Taylor <brian@resolvingarchitecture.dev>"]
 license = "MIT"
 edition = "2021"
 description = "An I2P client for 1M5: SAMv3 to a local router, or an embedded pure-Rust router via emissary"
-homepage = "https://resolvingarchitecture.io"
+homepage = "https://resolvingarchitecture.dev"
 repository = "https://github.com/resolvingarchitecture/i2p-rust"
 readme = "README.md"
 keywords = ["i2p", "sam", "privacy", "anonymity"]
